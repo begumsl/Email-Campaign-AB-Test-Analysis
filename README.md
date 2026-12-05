@@ -13,6 +13,13 @@ Analysis in SQL Server 2025; p-values computed in R.
 | Visit | 18.28% | 15.14% | 10.62% |
 | Spend per customer | $1.42 | $1.08 | $0.65 |
 
+Pairwise comparisons: conversion
+| Comparison | z | p (Holm) | Difference (pp) | 95% simultaneous CI | Lift | Odds ratio | Magnitude |
+|---|---:|---:|---:|:---:|---:|---:|---|
+| Mens – No E-Mail | 7.39 | 4.57e-13 | 0.68 | [0.46, 0.90] | 118.84% | 2.20 | Small |
+| Womens – No E-Mail | 3.78 | 3.14e-04 | 0.31 | [0.11, 0.51] | 54.33% | 1.55 | Very small |
+| Mens – Womens | 3.71 | 3.14e-04 | 0.37 | [0.13, 0.61] | 41.80% | 1.42 | Very small |
+
 - Both campaigns outperformed the control group on all three metrics.
 - Mens E-Mail roughly doubled the conversion rate compared with no e-mail
   (+0.68 pp; 95% simultaneous CI: 0.46 to 0.90 pp), about 7 additional
