@@ -56,9 +56,9 @@ women's merchandise, is more effective?
 
 | File | Description |
 |---|---|
-| `...sql` | Data cleaning |
-| `...sql` | Validity checks and analysis |
-| `...R` | p-value calculations |
+| `abtestdataquality.sql` | Data cleaning |
+| `abtest.sql` | Validity checks and analysis |
+| `abtest.R` | p-value calculations |
 | `abtest-report.pdf` | Full report |
 
 ## Limitations
